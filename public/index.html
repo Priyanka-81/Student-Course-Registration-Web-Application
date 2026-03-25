@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Portal </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div id="userProfile" class="profile-box" style="display:none">
+            Hi, <span id="userNameDisplay"></span> 
+        </div>
+    </header>
+
+    <div class="container">
+        <div id="loginSection" class="glass-card">
+            <h1>Student Login </h1>
+            <form id="loginForm">
+                <input type="text" id="name" placeholder="Full Name" required>
+                <input type="text" id="enrollNo" placeholder="Enrollment No" required>
+                <input type="email" id="email" placeholder="Email ID" required>
+                <button type="submit">Access Portal</button>
+            </form>
+        </div>
+
+        <div id="courseSection" style="display:none; width: 100%; max-width: 600px;">
+            <h2 style="color:#db7093; text-align: center;">Available Courses </h2>
+            <div id="courseContainer"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
